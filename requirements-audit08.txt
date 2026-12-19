@@ -1,0 +1,12 @@
+# Versions recorded in Notebook 08's FULL-run environment.json.
+# Python 3.13.18. PyTorch 2.14.1+cpu was also recorded; obtain a
+# compatible CPU build for your operating system separately.
+# This is a record, not a tested lockfile or guarantee of wheel availability.
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+xgboost==3.4.1
+scipy==1.16.3
+ipython
+jupyterlab

@@ -1,0 +1,14 @@
+# General dependencies across Notebooks 01–08 (not a tested lockfile).
+# Prefer the original recorded environments for exact replication.
+numpy
+pandas
+scikit-learn
+matplotlib
+scipy
+imbalanced-learn
+torch
+xgboost
+shap
+lime
+ipython
+jupyterlab

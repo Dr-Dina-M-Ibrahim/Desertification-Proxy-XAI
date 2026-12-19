@@ -1,0 +1,21 @@
+# Keep authorized research inputs and derived artifacts local by default.
+data/*
+!data/README.md
+!data/input_manifest.csv
+processed_*.csv
+audit*_outputs*/
+audit*_inputs*/
+audit*_results*.zip
+audit08_full_outputs_*/
+audit08_smoke_outputs_*/
+*.csv.gz
+*.pt
+*.pth
+*.pkl
+*.joblib
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+.DS_Store
