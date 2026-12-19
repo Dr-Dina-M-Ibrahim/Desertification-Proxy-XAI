@@ -1,0 +1,132 @@
+{
+  "C1_all": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "NIR",
+    "SWIR1",
+    "SWIR2",
+    "NDVI",
+    "NDWI_Positive",
+    "BSI",
+    "EVI",
+    "SAVI",
+    "THERMAL",
+    "THERMAL_RAW",
+    "Year",
+    "Month",
+    "Region",
+    "City"
+  ],
+  "C2_no_NDVI": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "NIR",
+    "SWIR1",
+    "SWIR2",
+    "NDWI_Positive",
+    "BSI",
+    "EVI",
+    "SAVI",
+    "THERMAL",
+    "THERMAL_RAW",
+    "Year",
+    "Month",
+    "Region",
+    "City"
+  ],
+  "C3_no_NDWI": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "NIR",
+    "SWIR1",
+    "SWIR2",
+    "NDVI",
+    "BSI",
+    "EVI",
+    "SAVI",
+    "THERMAL",
+    "THERMAL_RAW",
+    "Year",
+    "Month",
+    "Region",
+    "City"
+  ],
+  "C4_no_BSI": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "NIR",
+    "SWIR1",
+    "SWIR2",
+    "NDVI",
+    "NDWI_Positive",
+    "EVI",
+    "SAVI",
+    "THERMAL",
+    "THERMAL_RAW",
+    "Year",
+    "Month",
+    "Region",
+    "City"
+  ],
+  "C5_no_proxy": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "NIR",
+    "SWIR1",
+    "SWIR2",
+    "EVI",
+    "SAVI",
+    "THERMAL",
+    "THERMAL_RAW",
+    "Year",
+    "Month",
+    "Region",
+    "City"
+  ],
+  "C6_correlation": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "NIR",
+    "SWIR1",
+    "SWIR2",
+    "THERMAL",
+    "THERMAL_RAW",
+    "Year",
+    "Month",
+    "Region",
+    "City"
+  ],
+  "C7_constituent": [
+    "SWIR2",
+    "THERMAL",
+    "Year",
+    "Month",
+    "Region",
+    "City"
+  ],
+  "C8_conservative": [
+    "THERMAL",
+    "Year",
+    "Month",
+    "Region",
+    "City"
+  ],
+  "C9_no_location": [
+    "THERMAL",
+    "Year",
+    "Month"
+  ],
+  "C10_thermal_only": [
+    "THERMAL"
+  ],
+  "C11_time_only": [
+    "Year",
+    "Month"
+  ]
+}

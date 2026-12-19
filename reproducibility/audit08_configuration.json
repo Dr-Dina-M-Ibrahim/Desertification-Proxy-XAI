@@ -1,0 +1,86 @@
+{
+  "profile": "FULL",
+  "mask_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "forecast_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "rates": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "patterns": [
+    "random_full_row",
+    "contiguous_6_month"
+  ],
+  "block_months": 6,
+  "bootstrap_reps": 5000,
+  "forecast_features": [
+    "NDVI",
+    "BSI",
+    "THERMAL",
+    "EVI",
+    "SAVI",
+    "NDWI_Positive",
+    "BLUE",
+    "GREEN",
+    "RED",
+    "NIR",
+    "SWIR1",
+    "SWIR2"
+  ],
+  "reconstruction_targets": [
+    "NIR",
+    "NDVI",
+    "BSI",
+    "THERMAL"
+  ],
+  "forecast_targets": [
+    "NDVI",
+    "BSI",
+    "THERMAL"
+  ],
+  "reconstruction_trees": 50,
+  "n_jobs": 2,
+  "reference": "Notebook 05 v2 and Notebook 06 v2",
+  "thermal_units": "stored units; physical scale not verified",
+  "bootstrap_seed": 20261219,
+  "forecast_tree_settings": {
+    "RF": {
+      "n_estimators": 300,
+      "min_samples_leaf": 2
+    },
+    "XGB": {
+      "n_estimators": 200,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    }
+  },
+  "recurrent_settings": {
+    "input_size": 12,
+    "sequence_length": 3,
+    "hidden_size": 64,
+    "layers": 1,
+    "dropout": 0.2,
+    "dense_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "loss": "MSE",
+    "batch_size": 32,
+    "max_epochs": 100,
+    "patience": 10,
+    "gradient_clip": 1.0,
+    "device": "cpu",
+    "epoch_selection": "chronological inner split with horizon embargo; full-training refit"
+  }
+}
